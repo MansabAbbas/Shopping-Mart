@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hulolo Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hulolo Shopping Cart</h1>
+        <div class="products">
+            <div class="product">
+                <img src="https://m.media-amazon.com/images/I/91o2-SMlvML._AC_UY1000_.jpg" alt="Product 1">
+                <h3>Hand bag</h3>
+                <p>$29.00</p>
+                <button class="add-to-cart" data-id="1" data-name="Product 1" data-price="29.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-card-40-iphone15hero-202309_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=1693086369781" alt="Product 2">
+                <h3>SmartPhone</h3>
+                <p>$119.00</p>
+                <button class="add-to-cart" data-id="2" data-name="Product 2" data-price="119.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://m.media-amazon.com/images/I/51GvfZWM5VL._AC_UY1000_.jpg" alt="Product 3">
+                <h3>Shoes</h3>
+                <p>$10.00</p>
+                <button class="add-to-cart" data-id="3" data-name="Product 3" data-price="10.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw7646cf71/images/Titan/Catalog/90140QM03_1.jpg?sw=600&sh=600" alt="Product 4">
+                <h3>Watch </h3>
+                <p>$152.00</p>
+                <button class="add-to-cart" data-id="3" data-name="Product 3" data-price="152.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://in.louisvuitton.com/images/is/image/lv/1/PP_VP_L/louis-vuitton-lv-rise-square-sunglasses--Z1667W_PM2_Front%20view.jpg" alt="Product 5">
+                <h3>Sunglasses</h3>
+                <p>$45.00</p>
+                <button class="add-to-cart" data-id="3" data-name="Product 3" data-price="45.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://rukminim2.flixcart.com/image/850/1000/xif0q/sandal/t/u/l/-original-imagvcq7gfa7nntd.jpeg?q=90&crop=false" alt="Product 6">
+                <h3>Heels</h3>
+                <p>$29.00</p>
+                <button class="add-to-cart" data-id="3" data-name="Product 3" data-price="29.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://www.akway.in/cdn/shop/files/17b_907fbe7f-bd88-45e3-8ada-e1ff5862683f.jpg?v=1701922885&width=1445" alt="Product 6">
+                <h3>Lamp</h3>
+                <p>$30.00</p>
+                <button class="add-to-cart" data-id="3" data-name="Product 7" data-price="30.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://5.imimg.com/data5/DA/KC/UQ/GLADMIN-64752363/selection-018.png" alt="Product 6">
+                <h3>MAC Book</h3>
+                <p>$195.00</p>
+                <button class="add-to-cart" data-id="3" data-name="Product 8" data-price="195.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://mobitez.in/wp-content/uploads/2024/04/SONY-WH-CH720N-Blue.webp" alt="Product 6">
+                <h3>Headset</h3>
+                <p>$45.00</p>
+                <button class="add-to-cart" data-id="3" data-name="Product 9" data-price="5.00">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="cart">
+            <h2>Your Cart</h2>
+            <ul id="cart-items">
+                <!-- Cart items will appear here -->
+            </ul>
+            <p>Total: $<span id="total-price">0.00</span></p>
+            <button id="clear-cart">Clear Cart</button>
+        </div>
+    </div>
+
+    <script src="ques.js"></script>
+</body>
+</html>
